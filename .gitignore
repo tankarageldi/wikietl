@@ -1,0 +1,10 @@
+.env
+supabase_history_import.csv
+check.py
+dates.py
+last.py
+cleaned_file.csv
+supabase_history_import.csv
+supabase_history_final1.csv
+supabase_history_final.csv
+supabase_history_with_codes.csv
